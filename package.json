@@ -32,7 +32,7 @@
     "rxjs": "^7.5.4",
     "stream-http": "^3.2.0",
     "universal-analytics": "^0.5.3",
-    "zone.js": "^0.15.1"
+    "zone.js": "^0.16.0"
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^21.2.30",
